@@ -22,18 +22,18 @@ const mapData = {
 		},
 
 		"circulo4": {
-		title: "Aula 1",
-		description: "Aquí se encuentra un aula"
+		title: "Despacho",
+		description: "Aquí se encuentra el despacho"
 		},
 
 		"circulo5": {
-		title: "Taller",
-		description: "Información sobre el taller."
+		title: "Sala de exposiciones",
+		description: "Aquí se encuentra la sala de exposiciones."
 		},
 
 		"circulo6": {
-		title: "Biblioteca",
-		description: "Información sobre la biblioteca."
+		title: "Laboratorio",
+		description: "Aquí se encuentra un laboratorio."
 		},
 
 		"circulo7": {
