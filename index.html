@@ -13,8 +13,8 @@
 
     /* Cabecera y menú */
     .banner { display:block; width:100%; height:auto; margin-bottom:14px; }
-    nav { display:flex; flex-wrap:wrap; justify-content:center; font-size:12px; padding-bottom:16px; border-bottom:1px solid var(--linea); }
-    nav a { color:#333; text-decoration:none; padding:3px 10px; border-right:1px solid #333; line-height:1; }
+    nav { display:flex; flex-wrap:wrap; justify-content:center; font-size:11px; padding-bottom:16px; border-bottom:1px solid var(--linea); }
+    nav a { color:#333; text-decoration:none; padding:3px 8px; border-right:1px solid #333; line-height:1; }
     nav a:last-child { border-right:0; }
     nav a.activo, nav a:hover, nav a:focus-visible { color:var(--rosa); text-decoration:underline; outline:none; }
 
@@ -27,13 +27,6 @@
     .dia { color:var(--azul); font-size:10px; font-weight:bold; margin:18px 0 12px; }
     .bloque { margin:0 0 12px; font-size:10px; line-height:1.5; }
     .bloque strong { display:block; color:#444; }
-
-    /* Mapa interactivo */
-    .mapa { margin:28px 0 0; padding:22px 24px; border:2px solid var(--rosa); text-align:center; }
-    .mapa h2 { color:var(--rosa); font-size:18px; margin:0 0 8px; }
-    .mapa p { font-size:13px; line-height:1.5; margin:0 0 16px; }
-    .mapa a { display:inline-block; background:var(--rosa); color:#fff; text-decoration:none; font-weight:bold; font-size:14px; padding:10px 22px; }
-    .mapa a:hover, .mapa a:focus-visible { background:var(--azul); outline:none; }
 
     /* Pie */
     footer { margin-top:28px; padding-top:14px; border-top:1px solid var(--linea); text-align:center; font-size:11px; line-height:1.6; }
@@ -59,7 +52,7 @@
         <a href="#">Erasmus+</a>
         <a href="#">Secretaría/Admisión</a>
         <a href="#">Tablón de anuncios</a>
-        <a href="#mapa">Mapa</a>
+        <a href="mapa.html">Mapa</a>
       </nav>
     </header>
 
@@ -86,14 +79,6 @@
           <strong>1º CFGM Serigrafía, 1º CFGS Grabado, 1º CFGS Arte Textil y 1º CFGS Vidriera Artística:</strong>10,30 horas en la Biblioteca del centro con sus tutores/as.
           <strong>1º CFGM Pintura sobre Vidrio, 2º CFGM Pintura sobre Vidrio, 1º CFGS Fotografía, 1º CFGS Gráfica Interactiva:</strong>17,30 horas en la Biblioteca del centro con sus tutores/as.
         </div>
-      </section>
-
-      <!-- Mapa interactivo -->
-      <section class="mapa" id="mapa">
-        <h2>Mapa interactivo de la escuela</h2>
-        <p>¿No sabes dónde está un aula, la biblioteca o el patio? Explora el plano del centro.</p>
-        <!-- CAMBIA el href por la dirección de vuestro mapa (ej.: mapa.html o la URL de GitHub Pages) -->
-        <a href="mapa.html">Abrir el mapa</a>
       </section>
     </main>
 
